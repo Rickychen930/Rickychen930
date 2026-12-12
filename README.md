@@ -1,211 +1,184 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=240&section=header&text=Ricky%20Chen&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEER%20%7C%20BUILDER%20%7C%20FOUNDER&descSize=16&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:312E81,100:2563EB\&height=240\&section=header\&text=Ricky%20Chen\&fontSize=68\&fontColor=FFFFFF\&fontAlignY=38\&desc=ENGINEER%20%7C%20BUILDER%20%7C%20FOUNDER\&descSize=16\&descAlignY=58\&animation=fadeIn)" width="100%" />
+# Ricky Chen
 
-\<br/>
+**Software Engineer · Founder · Product Builder**
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=3000\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=700\&lines=Hey%2C+I)'m+Ricky+Chen+%F0%9F%91%8B;I+build+products+from+ideas+to+reality.;Full-Stack+Development+%7C+Applied+AI;Turning+complex+problems+into+simple+solutions.;Building+something+meaningful+every+day." alt="Typing SVG" />
+Building software, exploring ideas, and turning problems into things that work.
 
-\<br/>\<br/>
+<br/>
 
-\<a href="[https://rickychen930.cloud](https://rickychen930.cloud)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
-\<a href="[https://web-architech.co.au](https://web-architech.co.au)">
-\<img src="[https://img.shields.io/badge/WEB%20ARCHITECH-Build%20With%20Us-111827?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/WEB%20ARCHITECH-Build%20With%20Us-111827?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/rickychen930](https://www.linkedin.com/in/rickychen930)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+<a href="https://rickychen930.cloud"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://web-architech.co.au"><img src="https://img.shields.io/badge/Studio-Web--architech-18181B?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/rickychen930"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-\<br/>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=Rickychen930&label=PROFILE%20VIEWS&color=2563EB&style=flat-square](https://komarev.com/ghpvc/?username=Rickychen930\&label=PROFILE%20VIEWS\&color=2563EB\&style=flat-square)" />
+<img src="https://komarev.com/ghpvc/?username=Rickychen930&label=PROFILE+VIEWS&color=2563EB&style=flat-square" />
 
-\</div>
+</div>
 
 ---
 
-## `01` — About Me
+<div align="center">
 
-\<img align="right" width="280" src="[https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif](https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif)" />
+*Good software starts with understanding the problem.*
 
-I'm **Ricky**, a software engineer and founder based in Sydney, Australia.
+</div>
 
-I enjoy turning ideas into practical digital products — from web applications and mobile experiences to intelligent systems powered by AI.
+## About
 
-Currently focused on:
+I'm Ricky, a software engineer and founder based in Sydney, Australia.
 
-- Building digital products at **Web-architech**
-- Full-stack engineering and scalable architecture
-- Applied AI, machine learning and automation
-- iOS and cross-platform development
-- Exploring new technologies and building things that matter
+I enjoy working across the entire process of building software — from understanding an idea and designing the architecture to writing code, testing and shipping the final product.
 
-\<br clear="right"/>
+My work spans full-stack development, mobile applications and applied AI. I particularly enjoy projects that involve solving practical problems and making complicated processes simpler.
 
-> I believe great software isn't just about writing code. It's about solving the right problems.
+Currently, I'm building products at [Web-architech](https://web-architech.co.au) while completing my Master of Artificial Intelligence at UTS.
 
----
+## What I work with
 
-## `02` — Tech Arsenal
+<div align="center">
 
-\<div align="center">
+**Development**
 
-**LANGUAGES & FRAMEWORKS**
+<img src="https://skillicons.dev/icons?i=ts,js,python,swift,dart,php,react,astro,flutter&theme=dark" />
 
-\<img src="[https://skillicons.dev/icons?i=ts,js,python,swift,dart,php,react,astro,flutter&theme=dark&perline=9](https://skillicons.dev/icons?i=ts,js,python,swift,dart,php,react,astro,flutter\&theme=dark\&perline=9)" />
+<br/><br/>
 
-\<br/>\<br/>
+**AI & Data**
 
-**AI, DATA & MACHINE LEARNING**
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,jupyter&theme=dark" />
 
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,jupyter&theme=dark&perline=8](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,jupyter\&theme=dark\&perline=8)" />
+<br/><br/>
 
-\<br/>\<br/>
+**Infrastructure & Tools**
 
-**TOOLS & INFRASTRUCTURE**
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,azure,linux,vscode,figma&theme=dark" />
 
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,azure,linux,vscode,figma&theme=dark&perline=8](https://skillicons.dev/icons?i=git,github,docker,aws,azure,linux,vscode,figma\&theme=dark\&perline=8)" />
+</div>
 
-\</div>
+## Selected projects
 
----
+A few things I've been working on.
 
-## `03` — Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<div align="center">
+### 🌐 Personal Website
 
-### 🌐 Web-architech
+**My corner of the internet.**
 
-**Building digital experiences for modern businesses.**
+A personal website built with TypeScript to showcase my work, projects and engineering interests.
 
-\<a href="[https://web-architech.co.au](https://web-architech.co.au)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE%20WEBSITE-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
+[Visit website ↗](https://rickychen930.cloud)
 
-\</div>
+[View source ↗](https://github.com/Rickychen930/website-ts)
 
----
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 
-\<details>
-\<summary>\<b>🌐 Personal Website — website-ts\</b>\</summary>
+</td>
+<td width="50%" valign="top">
 
-A personal portfolio showcasing my engineering background, projects and work.
+### 👗 Gaussian Garments
 
-- TypeScript
-- Modern web development
-- Live: [https://rickychen930.cloud](https://rickychen930.cloud)
-- Repository: [https://github.com/Rickychen930/website-ts](https://github.com/Rickychen930/website-ts)
+**Exploring virtual try-on.**
 
-\</details>
+An industry project exploring computer vision, Gaussian splatting and CPU-based virtual try-on.
 
-\<details>
-\<summary>\<b>👗 Gaussian Garments — Virtual Try-On\</b>\</summary>
+[Explore repository ↗](https://github.com/Rickychen930/industry-project-gaussian-garments)
 
-An industry research project exploring CPU-based virtual try-on and Gaussian splatting.
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Computer%20Vision-6366F1?style=flat-square" />
 
-- Python
-- Computer Vision
-- Gaussian Splatting
-- Live capture and virtual wear
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Repository: [https://github.com/Rickychen930/industry-project-gaussian-garments](https://github.com/Rickychen930/industry-project-gaussian-garments)
+### 🤟 Auslan Image Processing
 
-\</details>
+**Working with visual language.**
 
-\<details>
-\<summary>\<b>🤟 Auslan Image Processing\</b>\</summary>
+Exploring image processing techniques for Auslan (Australian Sign Language) using Python and Jupyter notebooks.
 
-Exploring image processing techniques for Auslan (Australian Sign Language).
+[Explore repository ↗](https://github.com/Rickychen930/auslan-image-processing)
 
-- Python
-- Jupyter Notebook
-- Image Processing
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
 
-Repository: [https://github.com/Rickychen930/auslan-image-processing](https://github.com/Rickychen930/auslan-image-processing)
+</td>
+<td width="50%" valign="top">
 
-\</details>
+### 🧠 Reinforcement Learning
 
-\<details>
-\<summary>\<b>🧠 Reinforcement Learning\</b>\</summary>
+**Making complex ideas easier to understand.**
 
-Interactive learning materials and visual explanations of reinforcement learning concepts.
+Interactive study guides covering MDPs, dynamic programming, Monte Carlo, TD learning and DQN.
 
-- Markov Decision Processes
-- Dynamic Programming
-- Monte Carlo Methods
-- Temporal Difference Learning
-- Deep Q-Networks
+[Explore repository ↗](https://github.com/Rickychen930/reinforcement-learning)
 
-Repository: [https://github.com/Rickychen930/reinforcement-learning](https://github.com/Rickychen930/reinforcement-learning)
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine%20Learning-8B5CF6?style=flat-square" />
 
-\</details>
+</td>
+</tr>
+</table>
 
----
+## A little more about my work
 
-## `04` — GitHub Analytics
+- **Full-stack engineering** — building frontend experiences, APIs and backend systems.
+- **Applied AI** — experimenting with machine learning, computer vision and AI-powered applications.
+- **Mobile development** — building applications for iOS and cross-platform environments.
+- **Product development** — taking ideas from early concepts through development and release.
 
-\<div align="center">
+## GitHub
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Rickychen930&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Rickychen930\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />
+<div align="center">
 
-\<img width="49%" src="[https://streak-stats.demolab.com?user=Rickychen930&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Rickychen930\&theme=tokyonight\&hide_border=true)" />
+<a href="https://github.com/Rickychen930?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20my%20repositories-18181B?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<a href="https://github.com/Rickychen930?tab=stars">
+<img src="https://img.shields.io/badge/Projects%20I've%20starred-18181B?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rickychen930&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Rickychen930\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+<br/><br/>
 
-\</div>
+<img src="https://github-readme-stats.vercel.app/api?username=Rickychen930&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9" width="75%" alt="GitHub statistics" />
 
----
+</div>
 
-## `05` — Contribution Activity
+## Beyond the code
 
-\<div align="center">
+I'm always curious about how things work. Outside of development, I enjoy exploring new technologies, learning from different disciplines and working on ideas that challenge the way I think.
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Rickychen930&bg_color=0d1117&color=60a5fa&line=818cf8&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=Rickychen930\&bg_color=0d1117\&color=60a5fa\&line=818cf8\&point=ffffff\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" width="100%" />
-
-\<br/>\<br/>
-
-\<img src="[https://raw.githubusercontent.com/Rickychen930/Rickychen930/output/github-snake-dark.svg](https://raw.githubusercontent.com/Rickychen930/Rickychen930/output/github-snake-dark.svg)" width="100%" alt="Contribution Snake" />
-
-\</div>
+I believe the best way to learn is still to build something.
 
 ---
 
-## `06` — Beyond the Code
+<div align="center">
 
-\<div align="center">
+### Get in touch
 
-|    🚀 Building   |       🧠 Learning       |   🌏 Exploring   |
-| :--------------: | :---------------------: | :--------------: |
-|   Web products   | Artificial Intelligence | New technologies |
-|    Mobile apps   |  Software Architecture  |  Creative ideas  |
-| Business systems |     Machine Learning    | Better solutions |
+Have an interesting idea, project or just want to talk about technology?
 
-\</div>
+<br/>
 
----
+<a href="https://rickychen930.cloud">rickychen930.cloud</a>
 
-## `07` — Let's Connect
+<br/><br/>
 
-I'm always interested in meeting people who enjoy building, experimenting and solving interesting problems.
+<a href="https://www.linkedin.com/in/rickychen930">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/Rickychen930">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://web-architech.co.au">Web-architech</a>
 
-\<div align="center">
+<br/><br/>
 
-\<a href="[https://rickychen930.cloud](https://rickychen930.cloud)"> \<img src="[https://img.shields.io/badge/WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/WEBSITE-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/rickychen930](https://www.linkedin.com/in/rickychen930)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/Rickychen930](https://github.com/Rickychen930)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<sub>Built with curiosity and a lot of code.</sub>
 
-\<br/>\<br/>
-
-\<img src="[https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder](https://readme-jokes.vercel.app/api?theme=tokyonight\&hideBorder)" alt="Random developer joke" />
-
-\<br/>\<br/>
-
-**"Stay curious. Keep building. Make an impact."**
-
-\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0F172A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,50:312E81,100:0F172A\&height=120\&section=footer)" width="100%" />
-
-\</div>
+</div>
